@@ -1,0 +1,2005 @@
+{
+  "catatan": "Materi PAI BP Kurikulum Merdeka kelas 10-12. Urutan bab adalah rancangan berdasarkan CP Fase E-F; sesuaikan dengan buku siswa dan periksa teks ayat/hadis serta terjemahnya bersama guru PAI.",
+  "kelas": [
+    {
+      "tingkat": 10,
+      "fase": "E",
+      "bab": [
+        {
+          "id": "10-1",
+          "no": 1,
+          "elemen": "Al-Qur'an dan Hadis",
+          "judul": "Berlomba dalam Kebaikan dan Etos Kerja",
+          "ringkasan": "QS Al-Ma'idah: 48 dan At-Taubah: 105; hadis bekerja dengan tangan sendiri; alif lam qamariah-syamsiah.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS At-Taubah: 105 dengan tartil sesuai hukum bacaan alif lam dan lafaz jalalah.",
+            "Menganalisis kandungan QS Al-Ma'idah: 48 dan At-Taubah: 105 tentang berlomba dalam kebaikan dan etos kerja.",
+            "Menjelaskan hadis tentang keutamaan bekerja dengan tangan sendiri.",
+            "Menunjukkan sikap kerja keras, kreatif, dan bertanggung jawab dalam belajar."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Ma'idah [5]: 48 (penggalan)",
+              "arab": "فَاسْتَبِقُوا الْخَيْرٰتِۗ",
+              "terjemah": "\"…maka berlomba-lombalah dalam berbuat kebaikan…\""
+            },
+            {
+              "judul": "QS At-Taubah [9]: 105",
+              "arab": "وَقُلِ اعْمَلُوْا فَسَيَرَى اللّٰهُ عَمَلَكُمْ وَرَسُوْلُهٗ وَالْمُؤْمِنُوْنَۗ وَسَتُرَدُّوْنَ اِلٰى عٰلِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُوْنَۚ",
+              "terjemah": "\"Katakanlah (Nabi Muhammad), 'Bekerjalah! Maka, Allah, rasul-Nya, dan orang-orang mukmin akan melihat pekerjaanmu. Kamu akan dikembalikan kepada (Zat) yang mengetahui yang gaib dan yang nyata. Lalu, Dia akan memberitakan kepada kamu apa yang selama ini kamu kerjakan.'\""
+            },
+            {
+              "judul": "Hadis riwayat Bukhari",
+              "arab": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ",
+              "terjemah": "\"Tidaklah seseorang memakan makanan yang lebih baik daripada makanan dari hasil kerja tangannya sendiri.\" (HR. Bukhari)"
+            },
+            {
+              "judul": "Kandungan dan penjelasan",
+              "poin": [
+                "Berlomba dalam kebaikan (fastabiqul khairat): perbedaan jalan hidup tiap umat bukan untuk dipertentangkan, tetapi untuk saling berlomba berbuat baik.",
+                "Perintah bekerja: bagi pelajar, bekerja berarti bersungguh-sungguh belajar, berkarya, dan menyelesaikan tugas.",
+                "Setiap amal disaksikan: pekerjaan kita dilihat Allah, Rasul, dan orang beriman, sehingga kita terdorong bekerja jujur dan berkualitas.",
+                "Pertanggungjawaban di akhirat: semua amal akan diberitakan kembali oleh Allah Yang Maha Mengetahui yang gaib dan yang nyata.",
+                "Kemuliaan hasil usaha sendiri: rezeki terbaik berasal dari kerja sendiri, bukan meminta-minta atau mengambil hak orang lain."
+              ]
+            },
+            {
+              "judul": "Tajwid dalam QS At-Taubah: 105",
+              "poin": [
+                "الْغَيْبِ — alif lam bertemu غ: alif lam qamariah (lam dibaca jelas).",
+                "وَالْمُؤْمِنُوْنَ — alif lam bertemu م: alif lam qamariah.",
+                "وَالشَّهَادَةِ — alif lam bertemu ش: alif lam syamsiah (lam lebur).",
+                "فَسَيَرَى اللّٰهُ — lafaz Allah didahului fathah: tafkhim (dibaca tebal)."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Diskusi kelompok: cari tiga contoh berlomba dalam kebaikan di sekolah, di rumah, dan di media sosial.",
+            "Proyek sepekan: tiap kelompok merancang satu aksi kebaikan (mis. bersih kelas, sedekah buku) lalu melaporkan hasilnya.",
+            "Praktik tilawah: siswa membaca QS At-Taubah: 105 bergiliran; teman menandai hukum alif lam.",
+            "Refleksi: \"Satu kebiasaan menunda yang akan aku ubah mulai minggu ini adalah…\""
+          ],
+          "soal": [
+            {
+              "tanya": "Lafal فَاسْتَبِقُوا الْخَيْرٰتِ memerintahkan umat Islam untuk…",
+              "pilihan": [
+                "bersaing mencari harta",
+                "berlomba-lomba dalam kebaikan",
+                "menjauhi perbedaan",
+                "bekerja sendiri-sendiri"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Menurut QS At-Taubah: 105, pekerjaan manusia akan dilihat oleh…",
+              "pilihan": [
+                "Allah saja",
+                "malaikat dan manusia",
+                "Allah, Rasul-Nya, dan orang-orang mukmin",
+                "orang tua dan guru"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Hukum bacaan alif lam pada lafal وَالشَّهَادَةِ adalah…",
+              "pilihan": [
+                "alif lam qamariah",
+                "alif lam syamsiah",
+                "idgham bighunnah",
+                "ikhfa"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Hadis riwayat Bukhari dalam bab ini menjelaskan bahwa makanan terbaik adalah…",
+              "pilihan": [
+                "pemberian orang lain",
+                "yang paling mahal",
+                "hasil kerja tangan sendiri",
+                "hasil meminjam"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Sikap pelajar yang mencerminkan etos kerja sesuai QS At-Taubah: 105 adalah…",
+              "pilihan": [
+                "menyalin tugas teman",
+                "mengerjakan tugas sendiri dengan sungguh-sungguh dan tepat waktu",
+                "menunda tugas sampai batas akhir",
+                "belajar hanya saat ujian"
+              ],
+              "kunci": 1
+            }
+          ]
+        },
+        {
+          "id": "10-2",
+          "no": 2,
+          "elemen": "Akidah",
+          "judul": "Mengenal Allah melalui Asmaulhusna",
+          "ringkasan": "Al-Karim, Al-Mu'min, Al-Wakil, Al-Matin, Al-Jami', Al-'Adl, Al-Akhir dan teladannya.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian asmaulhusna beserta dalilnya.",
+            "Menjelaskan makna Al-Karim, Al-Mu'min, Al-Wakil, Al-Matin, Al-Jami', Al-'Adl, dan Al-Akhir.",
+            "Menunjukkan perilaku yang mencerminkan keimanan kepada ketujuh asmaulhusna tersebut."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-A'raf [7]: 180 (penggalan)",
+              "arab": "وَلِلّٰهِ الْاَسْمَاۤءُ الْحُسْنٰى فَادْعُوْهُ بِهَاۖ",
+              "terjemah": "\"Allah memiliki Asmaulhusna (nama-nama yang terbaik). Maka, bermohonlah kepada-Nya dengan (menyebut)-nya…\""
+            },
+            {
+              "judul": "Hadis riwayat Bukhari dan Muslim",
+              "arab": "إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا، مِائَةً إِلَّا وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
+              "terjemah": "\"Sesungguhnya Allah memiliki sembilan puluh sembilan nama, seratus kurang satu. Siapa yang menghafal (memahami dan mengamalkan)-nya, ia masuk surga.\""
+            },
+            {
+              "judul": "Pengertian",
+              "poin": [
+                "Asmaulhusna berasal dari kata al-asma' (nama-nama) dan al-husna (yang baik), yaitu nama-nama terbaik yang dimiliki Allah Swt.",
+                "Mengenal asmaulhusna membuat kita makin mengenal Allah, makin cinta, dan berusaha meneladani sifat-sifat baik sesuai kemampuan manusia."
+              ]
+            },
+            {
+              "judul": "Makna dan teladan tujuh asmaulhusna",
+              "poin": [
+                "Al-Karim (الْكَرِيْمُ) — Maha Mulia dan Maha Pemurah. Teladan: dermawan, suka berbagi, dan menjaga kehormatan diri.",
+                "Al-Mu'min (الْمُؤْمِنُ) — Maha Pemberi Rasa Aman. Teladan: membuat orang lain merasa aman, tidak merundung, dapat dipercaya.",
+                "Al-Wakil (الْوَكِيْلُ) — Maha Pemelihara dan tempat berserah diri. Teladan: berikhtiar sungguh-sungguh lalu bertawakal kepada Allah.",
+                "Al-Matin (الْمَتِيْنُ) — Maha Kokoh. Teladan: teguh pendirian dalam kebenaran dan tidak mudah putus asa.",
+                "Al-Jami' (الْجَامِعُ) — Maha Mengumpulkan; Allah akan mengumpulkan seluruh manusia pada hari kiamat. Teladan: mempererat persatuan dan persaudaraan.",
+                "Al-'Adl (الْعَدْلُ) — Maha Adil. Teladan: bersikap adil kepada siapa pun, termasuk saat menilai teman dan dalam kerja kelompok.",
+                "Al-Akhir (الْاٰخِرُ) — Maha Akhir; Allah tetap ada ketika segala sesuatu binasa. Teladan: menyadari dunia sementara sehingga rajin menyiapkan bekal akhirat."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Kerja kelompok: setiap kelompok mendapat satu asmaulhusna, lalu membuat poster berisi makna, dalil, dan tiga contoh perilaku.",
+            "Studi kasus: \"Temanmu menitipkan uang kas kelas.\" Asmaulhusna mana yang paling sesuai untuk diteladani? Jelaskan.",
+            "Refleksi: tulis satu asmaulhusna yang paling ingin kamu teladani minggu ini dan rencanakan caranya."
+          ],
+          "soal": [
+            {
+              "tanya": "Dalil tentang perintah berdoa dengan menyebut asmaulhusna terdapat dalam…",
+              "pilihan": [
+                "QS Al-Baqarah: 255",
+                "QS Al-A'raf: 180",
+                "QS Al-Ikhlas: 1",
+                "QS Al-Hujurat: 13"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Asmaulhusna yang berarti Maha Pemberi Rasa Aman adalah…",
+              "pilihan": [
+                "Al-Matin",
+                "Al-Wakil",
+                "Al-Mu'min",
+                "Al-Karim"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Seseorang belajar keras lalu menyerahkan hasil ujian kepada Allah. Sikap ini meneladani asmaulhusna…",
+              "pilihan": [
+                "Al-Wakil",
+                "Al-Jami'",
+                "Al-Akhir",
+                "Al-'Adl"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Membagi tugas kelompok secara merata sesuai kemampuan anggota mencerminkan keimanan kepada…",
+              "pilihan": [
+                "Al-Karim",
+                "Al-Matin",
+                "Al-Akhir",
+                "Al-'Adl"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Makna Al-Matin adalah…",
+              "pilihan": [
+                "Maha Pemurah",
+                "Maha Kokoh",
+                "Maha Mengumpulkan",
+                "Maha Akhir"
+              ],
+              "kunci": 1
+            }
+          ]
+        },
+        {
+          "id": "10-3",
+          "no": 3,
+          "elemen": "Akhlak",
+          "judul": "Kontrol Diri, Husnuzan, dan Ukhuwah",
+          "ringkasan": "Mujahadah an-nafs, prasangka baik, dan menjaga persaudaraan.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian kontrol diri (mujahadah an-nafs), husnuzan, dan ukhuwah beserta dalilnya.",
+            "Menganalisis manfaat ketiga sikap tersebut dalam kehidupan remaja.",
+            "Membiasakan diri menahan amarah, berprasangka baik, dan menjaga persaudaraan."
+          ],
+          "bagian": [
+            {
+              "judul": "Hadis riwayat Bukhari dan Muslim",
+              "arab": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+              "terjemah": "\"Orang yang kuat bukanlah orang yang pandai bergulat, tetapi orang yang kuat adalah yang mampu mengendalikan dirinya ketika marah.\""
+            },
+            {
+              "judul": "QS Al-Hujurat [49]: 12 (penggalan)",
+              "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اجْتَنِبُوْا كَثِيْرًا مِّنَ الظَّنِّۖ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ",
+              "terjemah": "\"Wahai orang-orang yang beriman, jauhilah banyak prasangka! Sesungguhnya sebagian prasangka itu dosa.\""
+            },
+            {
+              "judul": "QS Al-Hujurat [49]: 10",
+              "arab": "اِنَّمَا الْمُؤْمِنُوْنَ اِخْوَةٌ فَاَصْلِحُوْا بَيْنَ اَخَوَيْكُمْ وَاتَّقُوا اللّٰهَ لَعَلَّكُمْ تُرْحَمُوْنَ",
+              "terjemah": "\"Sesungguhnya orang-orang mukmin itu bersaudara. Oleh karena itu, damaikanlah kedua saudaramu (yang bertikai) dan bertakwalah kepada Allah agar kamu dirahmati.\""
+            },
+            {
+              "judul": "Kontrol diri (mujahadah an-nafs)",
+              "poin": [
+                "Mujahadah an-nafs adalah bersungguh-sungguh melawan hawa nafsu yang mengajak kepada keburukan.",
+                "Contoh: menahan marah, tidak membalas ejekan, mengurangi main gawai saat waktu belajar, dan tetap salat walau sedang sibuk.",
+                "Cara melatih: membaca ta'awuz saat marah, berwudu, diam sejenak, mengubah posisi (dari berdiri ke duduk), dan menjauhi pemicu."
+              ]
+            },
+            {
+              "judul": "Husnuzan (prasangka baik)",
+              "poin": [
+                "Husnuzan kepada Allah: yakin setiap ketentuan Allah mengandung hikmah.",
+                "Husnuzan kepada diri sendiri: percaya diri, optimis, dan mau berusaha.",
+                "Husnuzan kepada sesama: tidak mudah menuduh, mencari tahu kebenaran (tabayun) sebelum menilai orang lain."
+              ]
+            },
+            {
+              "judul": "Ukhuwah (persaudaraan)",
+              "poin": [
+                "Ukhuwah islamiyah: persaudaraan sesama muslim.",
+                "Ukhuwah wathaniyah: persaudaraan sesama warga bangsa.",
+                "Ukhuwah basyariyah (insaniyah): persaudaraan sesama manusia.",
+                "Menjaga ukhuwah: saling menyapa, menolong, mendamaikan yang bertikai, dan tidak saling mengejek."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Bermain peran: tiga situasi pemicu marah di sekolah; kelompok menampilkan cara mengendalikan diri yang tepat.",
+            "Diskusi: bagaimana sikap husnuzan saat membaca kabar yang belum jelas kebenarannya di grup WhatsApp?",
+            "Proyek kelas: \"Pekan Damai\" — setiap siswa menyapa dan membantu satu teman yang jarang diajak bicara.",
+            "Refleksi: kapan terakhir kali aku marah? Apa yang akan kulakukan berbeda di lain waktu?"
+          ],
+          "soal": [
+            {
+              "tanya": "Menurut hadis riwayat Bukhari dan Muslim, orang yang kuat adalah…",
+              "pilihan": [
+                "yang menang bergulat",
+                "yang mampu mengendalikan diri ketika marah",
+                "yang paling banyak teman",
+                "yang paling berani membalas"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "QS Al-Hujurat: 12 memerintahkan orang beriman untuk…",
+              "pilihan": [
+                "menjauhi banyak prasangka",
+                "memperbanyak sedekah",
+                "bermusyawarah",
+                "berlomba dalam kebaikan"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Persaudaraan sesama warga bangsa Indonesia disebut ukhuwah…",
+              "pilihan": [
+                "islamiyah",
+                "basyariyah",
+                "wathaniyah",
+                "insaniyah"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Sikap yang sesuai dengan QS Al-Hujurat: 10 ketika dua teman bertengkar adalah…",
+              "pilihan": [
+                "memihak teman yang lebih dekat",
+                "menyebarkan cerita pertengkaran",
+                "membiarkan saja",
+                "mendamaikan keduanya"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Berikut cara mengendalikan marah yang dianjurkan, kecuali…",
+              "pilihan": [
+                "membaca ta'awuz",
+                "berwudu",
+                "membalas dengan kata-kata kasar",
+                "duduk bila sedang berdiri"
+              ],
+              "kunci": 2
+            }
+          ]
+        },
+        {
+          "id": "10-4",
+          "no": 4,
+          "elemen": "Al-Qur'an dan Hadis",
+          "judul": "Menjauhi Pergaulan Bebas dan Zina",
+          "ringkasan": "QS Al-Isra: 32 dan An-Nur: 2; menjaga diri dan pergaulan remaja.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS Al-Isra: 32 dan An-Nur: 2 dengan tartil sesuai hukum tajwid.",
+            "Menjelaskan larangan mendekati zina dan dampak pergaulan bebas.",
+            "Menunjukkan sikap menjaga diri dan kehormatan dalam pergaulan, termasuk di dunia digital."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Isra [17]: 32",
+              "arab": "وَلَا تَقْرَبُوا الزِّنٰٓى اِنَّهٗ كَانَ فَاحِشَةًۗ وَسَاۤءَ سَبِيْلًا",
+              "terjemah": "\"Janganlah kamu mendekati zina. Sesungguhnya (zina) itu adalah perbuatan keji dan jalan terburuk.\""
+            },
+            {
+              "judul": "QS An-Nur [24]: 2 (penggalan)",
+              "arab": "اَلزَّانِيَةُ وَالزَّانِيْ فَاجْلِدُوْا كُلَّ وَاحِدٍ مِّنْهُمَا مِائَةَ جَلْدَةٍ",
+              "terjemah": "\"Pezina perempuan dan pezina laki-laki, deralah masing-masing dari keduanya seratus kali…\""
+            },
+            {
+              "judul": "Kandungan ayat",
+              "poin": [
+                "Allah tidak hanya melarang zina, tetapi juga melarang mendekatinya, yaitu semua perbuatan yang dapat mengantarkan kepada zina.",
+                "Zina disebut perbuatan keji (fahisyah) dan jalan terburuk karena merusak kehormatan, keturunan, keluarga, dan masa depan.",
+                "QS An-Nur: 2 menetapkan hukuman berat bagi pezina; ketentuan hukuman ini dijalankan oleh pemerintah yang berwenang, bukan oleh perorangan.",
+                "Beratnya hukuman menunjukkan betapa Islam menjaga kehormatan manusia."
+              ]
+            },
+            {
+              "judul": "Pergaulan bebas dan cara menghindarinya",
+              "poin": [
+                "Perbuatan yang mendekati zina: berduaan di tempat sepi (khalwat), pacaran yang melampaui batas, menonton atau menyebarkan konten pornografi.",
+                "Dampak: dosa, hilangnya kehormatan, kehamilan di luar nikah, putus sekolah, penyakit menular seksual, dan rusaknya hubungan keluarga.",
+                "Cara menjaga diri: menundukkan pandangan, berpakaian sopan, memilih teman yang baik, mengisi waktu dengan kegiatan positif, dan bijak memakai media sosial."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "وَلَا تَقْرَبُوا الزِّنٰٓى — alif lam bertemu ز: alif lam syamsiah.",
+                "كُلَّ وَاحِدٍ مِّنْهُمَا — tanwin bertemu م: idgham bighunnah.",
+                "مِّنْهُمَا — nun sukun bertemu ه: izhar halqi.",
+                "الزِّنٰٓى اِنَّهٗ — huruf mad bertemu hamzah di kata berikutnya: mad jaiz munfasil (2–5 harakat).",
+                "وَسَاۤءَ — huruf mad bertemu hamzah dalam satu kata: mad wajib muttasil (4–5 harakat)."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Diskusi kelompok: identifikasi lima perilaku remaja di media sosial yang bisa termasuk \"mendekati zina\" dan solusinya.",
+            "Membuat infografis kampanye \"Jaga Diri, Jaga Masa Depan\" untuk mading sekolah.",
+            "Praktik tilawah QS Al-Isra: 32 secara bergiliran dan menandai hukum tajwidnya.",
+            "Refleksi: kegiatan positif apa yang bisa kulakukan untuk mengisi waktu luang?"
+          ],
+          "soal": [
+            {
+              "tanya": "QS Al-Isra: 32 melarang manusia untuk…",
+              "pilihan": [
+                "berbuat zina saja",
+                "mendekati zina",
+                "bergaul dengan lawan jenis",
+                "keluar rumah"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Dalam QS Al-Isra: 32, zina disebut sebagai…",
+              "pilihan": [
+                "perbuatan keji dan jalan terburuk",
+                "dosa kecil",
+                "perbuatan makruh",
+                "kesalahan biasa"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal كُلَّ وَاحِدٍ مِّنْهُمَا (tanwin bertemu mim) adalah…",
+              "pilihan": [
+                "izhar halqi",
+                "ikhfa haqiqi",
+                "idgham bighunnah",
+                "iqlab"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Berikut cara menghindari pergaulan bebas, kecuali…",
+              "pilihan": [
+                "menundukkan pandangan",
+                "memilih teman yang baik",
+                "aktif di kegiatan positif",
+                "sering berduaan di tempat sepi"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Hukum bacaan alif lam pada lafal الزِّنٰٓى adalah…",
+              "pilihan": [
+                "alif lam syamsiah",
+                "alif lam qamariah",
+                "idgham mimi",
+                "ikhfa syafawi"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "10-5",
+          "no": 5,
+          "elemen": "Fikih",
+          "judul": "Haji, Zakat, dan Wakaf",
+          "ringkasan": "Ketentuan, tata cara, dan hikmahnya; zakat profesi dan wakaf produktif.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan ketentuan haji dan umrah: syarat, rukun, dan wajibnya.",
+            "Menjelaskan ketentuan zakat fitrah dan zakat mal serta golongan penerimanya.",
+            "Menjelaskan ketentuan wakaf dan contoh wakaf produktif.",
+            "Menunjukkan sikap peduli dan gemar berbagi."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Ali 'Imran [3]: 97 (penggalan)",
+              "arab": "وَلِلّٰهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ اِلَيْهِ سَبِيْلًاۗ",
+              "terjemah": "\"(Di antara) kewajiban manusia terhadap Allah adalah melaksanakan ibadah haji ke Baitullah, (yaitu bagi) orang yang mampu mengadakan perjalanan ke sana.\""
+            },
+            {
+              "judul": "QS At-Taubah [9]: 103 (penggalan)",
+              "arab": "خُذْ مِنْ اَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيْهِمْ بِهَا",
+              "terjemah": "\"Ambillah zakat dari harta mereka (guna) menyucikan dan membersihkan mereka…\""
+            },
+            {
+              "judul": "QS Ali 'Imran [3]: 92 (penggalan)",
+              "arab": "لَنْ تَنَالُوا الْبِرَّ حَتّٰى تُنْفِقُوْا مِمَّا تُحِبُّوْنَ",
+              "terjemah": "\"Kamu sekali-kali tidak akan memperoleh kebajikan sebelum kamu menginfakkan sebagian harta yang kamu cintai.\""
+            },
+            {
+              "judul": "Haji dan umrah",
+              "poin": [
+                "Haji wajib sekali seumur hidup bagi muslim yang balig, berakal, merdeka, dan mampu (istitha'ah).",
+                "Rukun haji: ihram, wukuf di Arafah, tawaf ifadah, sa'i, tahallul (mencukur rambut), dan tertib. Jika rukun ditinggalkan, hajinya tidak sah.",
+                "Wajib haji: ihram dari miqat, mabit di Muzdalifah, mabit di Mina, melontar jamrah, tawaf wada', dan menjauhi larangan ihram. Jika ditinggalkan, haji tetap sah tetapi wajib membayar dam.",
+                "Umrah: ihram, tawaf, sa'i, dan tahallul; dapat dikerjakan kapan saja."
+              ]
+            },
+            {
+              "judul": "Zakat",
+              "poin": [
+                "Zakat fitrah wajib bagi setiap muslim di akhir Ramadan, sebesar satu sha' makanan pokok (di Indonesia sekitar 2,5 kg atau 3,5 liter beras).",
+                "Zakat mal (harta): emas, perak, uang, perdagangan, pertanian, peternakan, dan penghasilan. Contoh: zakat emas wajib bila mencapai nisab 85 gram dan haul satu tahun, kadarnya 2,5%.",
+                "Penerima zakat (8 asnaf, QS At-Taubah: 60): fakir, miskin, amil, mualaf, riqab, garim (orang berutang), fisabilillah, dan ibnu sabil.",
+                "Di Indonesia, pengelolaan zakat diatur dalam UU No. 23 Tahun 2011 dan dilaksanakan oleh BAZNAS serta LAZ."
+              ]
+            },
+            {
+              "judul": "Wakaf",
+              "poin": [
+                "Wakaf adalah menahan harta yang tahan lama agar manfaatnya digunakan untuk kebaikan, sedangkan pokok hartanya tetap.",
+                "Rukun wakaf: wakif (yang berwakaf), mauquf bih (harta wakaf), mauquf 'alaih (penerima manfaat), dan sighat (ikrar).",
+                "Wakaf produktif: harta wakaf dikelola agar menghasilkan, misalnya kebun, toko, atau wakaf uang, lalu hasilnya untuk pendidikan dan kesejahteraan umat.",
+                "Wakaf di Indonesia diatur dalam UU No. 41 Tahun 2004 tentang Wakaf."
+              ]
+            },
+            {
+              "judul": "Hikmah",
+              "poin": [
+                "Haji menumbuhkan persatuan umat, kesabaran, dan kesadaran bahwa semua manusia sama di hadapan Allah.",
+                "Zakat menyucikan harta dan jiwa, mengurangi kesenjangan, dan menumbuhkan kepedulian.",
+                "Wakaf menjadi amal jariah yang pahalanya terus mengalir."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Simulasi manasik haji sederhana di halaman sekolah (tawaf dan sa'i) menggunakan peta urutan kegiatan.",
+            "Latihan hitung: jika seseorang menyimpan 100 gram emas selama satu tahun, berapa zakat yang wajib dikeluarkan?",
+            "Diskusi: cari satu contoh wakaf produktif di daerahmu atau di internet, lalu presentasikan manfaatnya.",
+            "Refleksi: bentuk berbagi apa yang bisa kulakukan sebagai pelajar?"
+          ],
+          "soal": [
+            {
+              "tanya": "Berikut yang termasuk rukun haji adalah…",
+              "pilihan": [
+                "melontar jamrah",
+                "mabit di Mina",
+                "wukuf di Arafah",
+                "tawaf wada'"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Jika wajib haji ditinggalkan, maka…",
+              "pilihan": [
+                "hajinya batal",
+                "haji tetap sah tetapi wajib membayar dam",
+                "harus mengulang tahun depan",
+                "tidak ada akibat apa pun"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Zakat emas wajib dikeluarkan bila mencapai nisab…",
+              "pilihan": [
+                "85 gram",
+                "50 gram",
+                "100 gram",
+                "20 gram"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Seseorang memiliki 100 gram emas selama satu tahun. Zakat yang wajib dikeluarkan adalah…",
+              "pilihan": [
+                "10 gram",
+                "5 gram",
+                "1 gram",
+                "2,5 gram"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Orang yang mewakafkan hartanya disebut…",
+              "pilihan": [
+                "mauquf 'alaih",
+                "nazir",
+                "wakif",
+                "mustahik"
+              ],
+              "kunci": 2
+            }
+          ]
+        },
+        {
+          "id": "10-6",
+          "no": 6,
+          "elemen": "Sejarah Peradaban Islam",
+          "judul": "Masa Keemasan Peradaban Islam",
+          "ringkasan": "Dinasti Abbasiyah, Baitul Hikmah, dan ilmuwan muslim.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan sejarah berdiri dan berkembangnya Dinasti Abbasiyah.",
+            "Menganalisis faktor kemajuan ilmu pengetahuan pada masa Abbasiyah.",
+            "Mengidentifikasi ilmuwan muslim dan sumbangannya.",
+            "Meneladani semangat ilmuwan muslim dalam menuntut ilmu."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-'Alaq [96]: 1",
+              "arab": "اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِيْ خَلَقَۚ",
+              "terjemah": "\"Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan!\" — wahyu pertama ini menjadi dorongan utama umat Islam untuk membaca, meneliti, dan menulis."
+            },
+            {
+              "judul": "Berdiri dan berkembangnya Dinasti Abbasiyah",
+              "poin": [
+                "Dinasti Abbasiyah berdiri tahun 750 M (132 H) menggantikan Dinasti Umayyah. Khalifah pertamanya Abu al-Abbas as-Saffah.",
+                "Khalifah Abu Ja'far al-Manshur membangun kota Baghdad sebagai ibu kota (sekitar 762 M).",
+                "Masa puncak terjadi pada pemerintahan Harun ar-Rasyid dan putranya, al-Ma'mun.",
+                "Kekuasaan Abbasiyah di Baghdad berakhir tahun 1258 M ketika kota itu dihancurkan pasukan Mongol di bawah Hulagu Khan."
+              ]
+            },
+            {
+              "judul": "Faktor kemajuan ilmu pengetahuan",
+              "poin": [
+                "Dukungan khalifah terhadap ilmu dan ulama.",
+                "Baitul Hikmah di Baghdad, yang berkembang pesat pada masa al-Ma'mun, menjadi pusat penerjemahan, perpustakaan, dan penelitian.",
+                "Gerakan penerjemahan karya Yunani, Persia, dan India ke bahasa Arab.",
+                "Teknologi kertas yang membuat buku lebih mudah diperbanyak.",
+                "Semangat ajaran Islam yang mewajibkan menuntut ilmu."
+              ]
+            },
+            {
+              "judul": "Ilmuwan dan ulama muslim",
+              "poin": [
+                "Al-Khawarizmi — matematika: aljabar; namanya menjadi asal kata \"algoritma\".",
+                "Ibnu Sina — kedokteran: kitab Al-Qanun fi ath-Thibb yang dipakai di Eropa selama berabad-abad.",
+                "Ar-Razi — kedokteran dan kimia.",
+                "Al-Kindi dan Al-Farabi — filsafat.",
+                "Imam mazhab (Abu Hanifah, Malik, Syafi'i, Ahmad bin Hanbal) serta Imam Bukhari dan Muslim dalam ilmu fikih dan hadis."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Kerja kelompok: buat linimasa Dinasti Abbasiyah dari berdiri hingga runtuh.",
+            "Profil tokoh: setiap siswa memilih satu ilmuwan muslim dan membuat kartu profil (karya dan sumbangannya hari ini).",
+            "Diskusi: apa yang bisa dipelajari dari Baitul Hikmah untuk perpustakaan sekolah kita?",
+            "Refleksi: bidang ilmu apa yang ingin kutekuni untuk memberi manfaat bagi umat?"
+          ],
+          "soal": [
+            {
+              "tanya": "Ibu kota Dinasti Abbasiyah yang dibangun oleh Abu Ja'far al-Manshur adalah…",
+              "pilihan": [
+                "Damaskus",
+                "Kairo",
+                "Baghdad",
+                "Kordoba"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Pusat penerjemahan dan perpustakaan terkenal pada masa Abbasiyah adalah…",
+              "pilihan": [
+                "Baitul Hikmah",
+                "Baitul Mal",
+                "Darun Nadwah",
+                "Al-Azhar"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Ilmuwan muslim yang dikenal sebagai bapak aljabar adalah…",
+              "pilihan": [
+                "Ibnu Sina",
+                "Al-Kindi",
+                "Ar-Razi",
+                "Al-Khawarizmi"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Kitab kedokteran Al-Qanun fi ath-Thibb ditulis oleh…",
+              "pilihan": [
+                "Al-Farabi",
+                "Ibnu Sina",
+                "Al-Khawarizmi",
+                "Imam Syafi'i"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Kekuasaan Abbasiyah di Baghdad berakhir pada tahun 1258 M akibat serangan…",
+              "pilihan": [
+                "Bangsa Mongol",
+                "Tentara Salib",
+                "Dinasti Umayyah",
+                "Turki Usmani"
+              ],
+              "kunci": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tingkat": 11,
+      "fase": "F",
+      "bab": [
+        {
+          "id": "11-1",
+          "no": 1,
+          "elemen": "Al-Qur'an dan Hadis",
+          "judul": "Berpikir Kritis dan Bersikap Demokratis",
+          "ringkasan": "QS Ali 'Imran: 190–191 dan 159; musyawarah.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS Ali 'Imran: 190–191 dengan tartil sesuai hukum tajwid.",
+            "Menganalisis perintah berpikir kritis (ulul albab) dan bermusyawarah.",
+            "Menunjukkan sikap kritis terhadap informasi dan demokratis dalam mengambil keputusan."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Ali 'Imran [3]: 190",
+              "arab": "اِنَّ فِيْ خَلْقِ السَّمٰوٰتِ وَالْاَرْضِ وَاخْتِلَافِ الَّيْلِ وَالنَّهَارِ لَاٰيٰتٍ لِّاُولِى الْاَلْبَابِۙ",
+              "terjemah": "\"Sesungguhnya dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda (kebesaran Allah) bagi orang yang berakal,\""
+            },
+            {
+              "judul": "QS Ali 'Imran [3]: 191",
+              "arab": "الَّذِيْنَ يَذْكُرُوْنَ اللّٰهَ قِيٰمًا وَّقُعُوْدًا وَّعَلٰى جُنُوْبِهِمْ وَيَتَفَكَّرُوْنَ فِيْ خَلْقِ السَّمٰوٰتِ وَالْاَرْضِۚ رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلًاۚ سُبْحٰنَكَ فَقِنَا عَذَابَ النَّارِ",
+              "terjemah": "\"(yaitu) orang-orang yang mengingat Allah sambil berdiri, duduk, atau dalam keadaan berbaring, dan memikirkan tentang penciptaan langit dan bumi (seraya berkata), 'Ya Tuhan kami, tidaklah Engkau menciptakan semua ini sia-sia. Mahasuci Engkau. Lindungilah kami dari azab neraka.'\""
+            },
+            {
+              "judul": "QS Ali 'Imran [3]: 159 (penggalan)",
+              "arab": "وَشَاوِرْهُمْ فِى الْاَمْرِۚ فَاِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللّٰهِۗ",
+              "terjemah": "\"…dan bermusyawarahlah dengan mereka dalam segala urusan (penting). Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah.\""
+            },
+            {
+              "judul": "Kandungan ayat",
+              "poin": [
+                "Ulul albab adalah orang berakal yang memadukan zikir (selalu ingat Allah) dan fikir (merenungkan ciptaan Allah).",
+                "Berpikir kritis berarti tidak menerima informasi begitu saja: memeriksa sumber, membandingkan bukti, dan menarik kesimpulan dengan jujur.",
+                "Hasil berpikir yang benar membawa kepada pengakuan akan kebesaran Allah: \"Tidaklah Engkau menciptakan semua ini sia-sia.\"",
+                "QS Ali 'Imran: 159 memerintahkan musyawarah dalam urusan bersama, lalu bertawakal setelah keputusan diambil.",
+                "Sikap demokratis: menghargai pendapat orang lain, menerima keputusan bersama, dan ikut melaksanakannya walau berbeda pendapat."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "لَاٰيٰتٍ لِّاُولِى — tanwin bertemu ل: idgham bilaghunnah.",
+                "قِيٰمًا وَّقُعُوْدًا — tanwin bertemu و: idgham bighunnah.",
+                "السَّمٰوٰتِ — alif lam bertemu س: alif lam syamsiah.",
+                "وَالْاَرْضِ — alif lam bertemu ا (hamzah): alif lam qamariah."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Cek fakta: guru membagikan tiga berita viral; kelompok memeriksa sumber dan menentukan mana yang benar, salah, atau belum pasti.",
+            "Simulasi musyawarah kelas untuk menentukan program kelas, lalu tuliskan notulen dan keputusannya.",
+            "Tadabur alam: amati satu ciptaan Allah di sekitar sekolah dan tuliskan tiga hal yang menunjukkan kebesaran-Nya.",
+            "Refleksi: pernahkah aku menyebarkan informasi tanpa memeriksanya terlebih dahulu?"
+          ],
+          "soal": [
+            {
+              "tanya": "Orang yang disebut ulul albab dalam QS Ali 'Imran: 190–191 adalah orang yang…",
+              "pilihan": [
+                "kaya raya",
+                "berzikir dan memikirkan ciptaan Allah",
+                "paling banyak bicara",
+                "berkuasa"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Perintah bermusyawarah terdapat dalam QS Ali 'Imran ayat…",
+              "pilihan": [
+                "159",
+                "190",
+                "191",
+                "97"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal لَاٰيٰتٍ لِّاُولِى adalah…",
+              "pilihan": [
+                "idgham bighunnah",
+                "ikhfa haqiqi",
+                "idgham bilaghunnah",
+                "izhar halqi"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Sikap kritis yang tepat saat menerima pesan berantai di media sosial adalah…",
+              "pilihan": [
+                "langsung meneruskan",
+                "menghapus tanpa membaca",
+                "mempercayai karena banyak yang membagikan",
+                "memeriksa sumber dan kebenarannya"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Setelah keputusan musyawarah diambil, menurut QS Ali 'Imran: 159 kita harus…",
+              "pilihan": [
+                "bertawakal kepada Allah",
+                "mengulang musyawarah",
+                "menolak bila tidak setuju",
+                "mencari pendukung lain"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "11-2",
+          "no": 2,
+          "elemen": "Akidah",
+          "judul": "Iman kepada Kitab dan Rasul Allah",
+          "ringkasan": "Kitab-kitab Allah, sifat rasul, dan meneladani Rasulullah saw.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian dan dalil iman kepada kitab-kitab dan rasul-rasul Allah.",
+            "Mengidentifikasi kitab-kitab Allah dan rasul penerimanya.",
+            "Menjelaskan sifat wajib, mustahil, dan jaiz bagi rasul.",
+            "Meneladani akhlak Rasulullah saw. dalam kehidupan sehari-hari."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Baqarah [2]: 285 (penggalan)",
+              "arab": "كُلٌّ اٰمَنَ بِاللّٰهِ وَمَلٰۤىِٕكَتِهٖ وَكُتُبِهٖ وَرُسُلِهٖۗ لَا نُفَرِّقُ بَيْنَ اَحَدٍ مِّنْ رُّسُلِهٖ",
+              "terjemah": "\"Semua beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, dan rasul-rasul-Nya. (Mereka berkata,) 'Kami tidak membeda-bedakan seorang pun dari rasul-rasul-Nya.'\""
+            },
+            {
+              "judul": "QS Al-Ahzab [33]: 21 (penggalan)",
+              "arab": "لَقَدْ كَانَ لَكُمْ فِيْ رَسُوْلِ اللّٰهِ اُسْوَةٌ حَسَنَةٌ",
+              "terjemah": "\"Sungguh, pada (diri) Rasulullah benar-benar ada suri teladan yang baik bagimu…\""
+            },
+            {
+              "judul": "Iman kepada kitab-kitab Allah",
+              "poin": [
+                "Iman kepada kitab berarti meyakini bahwa Allah menurunkan kitab kepada rasul-Nya sebagai petunjuk bagi manusia.",
+                "Taurat kepada Nabi Musa a.s., Zabur kepada Nabi Daud a.s., Injil kepada Nabi Isa a.s., dan Al-Qur'an kepada Nabi Muhammad saw.",
+                "Selain kitab, ada suhuf (lembaran wahyu), antara lain kepada Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+                "Al-Qur'an adalah kitab terakhir yang membenarkan kitab sebelumnya dan dijaga keasliannya oleh Allah.",
+                "Wujud iman: membaca, mempelajari, mengamalkan, dan menghormati Al-Qur'an."
+              ]
+            },
+            {
+              "judul": "Iman kepada rasul-rasul Allah",
+              "poin": [
+                "Rasul adalah manusia pilihan yang menerima wahyu dan wajib menyampaikannya kepada umat. Nama rasul yang wajib diketahui dalam Al-Qur'an ada 25.",
+                "Ulul azmi (rasul yang paling teguh): Nabi Nuh, Ibrahim, Musa, Isa, dan Muhammad.",
+                "Sifat wajib rasul: siddiq (jujur), amanah (dapat dipercaya), tablig (menyampaikan), fatanah (cerdas).",
+                "Sifat mustahil: kizib (dusta), khianat, kitman (menyembunyikan), baladah (bodoh).",
+                "Sifat jaiz: a'radul basyariyah — sifat manusiawi seperti makan, minum, sakit, dan menikah.",
+                "Nabi Muhammad saw. adalah nabi dan rasul terakhir (khatamun nabiyyin)."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Tabel kelompok: pasangkan kitab, rasul penerima, bahasa, dan umatnya.",
+            "Diskusi: bagaimana sifat siddiq, amanah, tablig, dan fatanah bisa diterapkan sebagai ketua kelas atau anggota OSIS?",
+            "Program kelas: target tilawah satu halaman Al-Qur'an setiap hari selama sepekan.",
+            "Refleksi: akhlak Rasulullah saw. mana yang paling ingin kuteladani?"
+          ],
+          "soal": [
+            {
+              "tanya": "Kitab Zabur diturunkan kepada…",
+              "pilihan": [
+                "Nabi Musa a.s.",
+                "Nabi Isa a.s.",
+                "Nabi Daud a.s.",
+                "Nabi Ibrahim a.s."
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Sifat wajib rasul yang berarti menyampaikan wahyu adalah…",
+              "pilihan": [
+                "tablig",
+                "siddiq",
+                "amanah",
+                "fatanah"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Sifat mustahil bagi rasul yang merupakan lawan dari amanah adalah…",
+              "pilihan": [
+                "kizib",
+                "kitman",
+                "baladah",
+                "khianat"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Berikut yang termasuk rasul ulul azmi adalah…",
+              "pilihan": [
+                "Nabi Adam a.s.",
+                "Nabi Nuh a.s.",
+                "Nabi Yusuf a.s.",
+                "Nabi Sulaiman a.s."
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Ayat yang menyatakan bahwa Rasulullah adalah suri teladan yang baik adalah…",
+              "pilihan": [
+                "QS Al-Baqarah: 285",
+                "QS Ali 'Imran: 159",
+                "QS Al-Ahzab: 21",
+                "QS Al-Isra: 32"
+              ],
+              "kunci": 2
+            }
+          ]
+        },
+        {
+          "id": "11-3",
+          "no": 3,
+          "elemen": "Akhlak",
+          "judul": "Menghindari Perilaku Tercela",
+          "ringkasan": "Hasad, riya, fitnah, dan namimah, termasuk di media sosial.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian hasad, riya, fitnah (menyebarkan tuduhan palsu), dan namimah beserta dalilnya.",
+            "Menganalisis dampak perilaku tercela tersebut, termasuk di media sosial.",
+            "Membiasakan tabayun dan menghindari perilaku tercela."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Hujurat [49]: 6",
+              "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ جَاۤءَكُمْ فَاسِقٌۢ بِنَبَاٍ فَتَبَيَّنُوْٓا اَنْ تُصِيْبُوْا قَوْمًاۢ بِجَهَالَةٍ فَتُصْبِحُوْا عَلٰى مَا فَعَلْتُمْ نٰدِمِيْنَ",
+              "terjemah": "\"Wahai orang-orang yang beriman, jika seorang fasik datang kepadamu membawa berita penting, maka telitilah kebenarannya agar kamu tidak mencelakakan suatu kaum karena ketidaktahuan(-mu) yang berakibat kamu menyesali perbuatanmu itu.\""
+            },
+            {
+              "judul": "QS Al-Ma'un [107]: 4–6",
+              "arab": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+              "terjemah": "\"Maka, celakalah orang-orang yang melaksanakan salat, (yaitu) yang lalai terhadap salatnya, yang berbuat riya.\""
+            },
+            {
+              "judul": "Hadis riwayat Muslim",
+              "arab": "لَا يَدْخُلُ الْجَنَّةَ نَمَّامٌ",
+              "terjemah": "\"Tidak akan masuk surga orang yang suka mengadu domba.\""
+            },
+            {
+              "judul": "Empat perilaku tercela",
+              "poin": [
+                "Hasad (dengki): tidak senang melihat orang lain mendapat nikmat dan berharap nikmat itu hilang. Lawannya: bersyukur dan ikut senang atas keberhasilan teman.",
+                "Riya: beramal agar dilihat dan dipuji orang. Riya menghapus pahala. Lawannya: ikhlas.",
+                "Fitnah (dalam arti menyebarkan tuduhan palsu): menyebarkan berita bohong yang merugikan orang lain; dosanya sangat besar.",
+                "Namimah (adu domba): memindahkan perkataan seseorang kepada orang lain untuk merusak hubungan mereka."
+              ]
+            },
+            {
+              "judul": "Di media sosial",
+              "poin": [
+                "Pamer ibadah atau harta demi like dan pujian dapat menjerumuskan pada riya.",
+                "Membagikan tangkapan layar percakapan untuk memanas-manasi termasuk namimah.",
+                "Menyebarkan hoaks atau tuduhan tanpa bukti termasuk fitnah dan dapat melanggar hukum (UU ITE).",
+                "Kunci menghindarinya: tabayun (cek kebenaran), menahan jari sebelum mengetik, dan meluruskan niat."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "فَاسِقٌۢ بِنَبَاٍ — tanwin bertemu ب: iqlab.",
+                "قَوْمًاۢ بِجَهَالَةٍ — tanwin bertemu ب: iqlab.",
+                "فَوَيْلٌ لِّلْمُصَلِّيْنَ — tanwin bertemu ل: idgham bilaghunnah.",
+                "اِنْ جَاۤءَكُمْ — nun sukun bertemu ج: ikhfa haqiqi."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Analisis kasus: kelompok menganalisis tiga unggahan media sosial (fiktif) dan menentukan perilaku tercela yang terjadi serta solusinya.",
+            "Membuat \"Panduan 5 Langkah Tabayun\" sebelum membagikan informasi.",
+            "Praktik tilawah QS Al-Hujurat: 6 dan menandai bacaan iqlab.",
+            "Refleksi: apakah ada amal yang kulakukan agar dipuji orang? Bagaimana meluruskan niatku?"
+          ],
+          "soal": [
+            {
+              "tanya": "QS Al-Hujurat: 6 memerintahkan kita untuk… bila menerima berita dari orang fasik.",
+              "pilihan": [
+                "langsung menyebarkannya",
+                "meneliti kebenarannya",
+                "mengabaikannya",
+                "membalas pembawa berita"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Beramal agar dilihat dan dipuji orang lain disebut…",
+              "pilihan": [
+                "hasad",
+                "namimah",
+                "riya",
+                "ujub"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Menurut hadis riwayat Muslim, orang yang tidak akan masuk surga adalah…",
+              "pilihan": [
+                "orang yang suka mengadu domba",
+                "orang yang miskin",
+                "orang yang pendiam",
+                "orang yang sakit"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal فَاسِقٌۢ بِنَبَاٍ adalah…",
+              "pilihan": [
+                "ikhfa haqiqi",
+                "idgham bighunnah",
+                "izhar halqi",
+                "iqlab"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Sikap yang menjadi lawan dari hasad adalah…",
+              "pilihan": [
+                "ikut senang atas nikmat yang diterima orang lain",
+                "menyembunyikan prestasi",
+                "bersaing tidak sehat",
+                "menghindari teman yang berprestasi"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "11-4",
+          "no": 4,
+          "elemen": "Al-Qur'an dan Hadis",
+          "judul": "Menghargai Kehidupan dan Toleransi",
+          "ringkasan": "QS Al-Ma'idah: 32 dan Yunus: 40–41; moderasi beragama.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS Yunus: 40–41 dengan tartil sesuai hukum tajwid.",
+            "Menganalisis kandungan QS Al-Ma'idah: 32 tentang menjaga kehidupan dan QS Yunus: 40–41 tentang toleransi.",
+            "Menjelaskan indikator moderasi beragama.",
+            "Menunjukkan sikap toleran dan antikekerasan."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Ma'idah [5]: 32 (penggalan)",
+              "arab": "مَنْ قَتَلَ نَفْسًاۢ بِغَيْرِ نَفْسٍ اَوْ فَسَادٍ فِى الْاَرْضِ فَكَاَنَّمَا قَتَلَ النَّاسَ جَمِيْعًاۗ وَمَنْ اَحْيَاهَا فَكَاَنَّمَآ اَحْيَا النَّاسَ جَمِيْعًاۗ",
+              "terjemah": "\"…barangsiapa membunuh seseorang bukan karena orang itu membunuh orang lain atau bukan karena berbuat kerusakan di bumi, maka seakan-akan dia telah membunuh semua manusia. Barangsiapa memelihara kehidupan seorang manusia, dia seakan-akan telah memelihara kehidupan semua manusia.\""
+            },
+            {
+              "judul": "QS Yunus [10]: 40",
+              "arab": "وَمِنْهُمْ مَّنْ يُّؤْمِنُ بِهٖ وَمِنْهُمْ مَّنْ لَّا يُؤْمِنُ بِهٖۗ وَرَبُّكَ اَعْلَمُ بِالْمُفْسِدِيْنَ",
+              "terjemah": "\"Di antara mereka ada orang yang beriman kepadanya (Al-Qur'an) dan ada (pula) orang yang tidak beriman kepadanya. Tuhanmu lebih mengetahui tentang orang-orang yang berbuat kerusakan.\""
+            },
+            {
+              "judul": "QS Yunus [10]: 41",
+              "arab": "وَاِنْ كَذَّبُوْكَ فَقُلْ لِّيْ عَمَلِيْ وَلَكُمْ عَمَلُكُمْۚ اَنْتُمْ بَرِيْۤـُٔوْنَ مِمَّآ اَعْمَلُ وَاَنَا۠ بَرِيْۤءٌ مِّمَّا تَعْمَلُوْنَ",
+              "terjemah": "\"Jika mereka mendustakanmu (Nabi Muhammad), katakanlah, 'Bagiku perbuatanku dan bagimu perbuatanmu. Kamu berlepas diri dari apa yang aku perbuat dan aku pun berlepas diri dari apa yang kamu perbuat.'\""
+            },
+            {
+              "judul": "Kandungan ayat",
+              "poin": [
+                "Nyawa setiap manusia sangat berharga: membunuh satu jiwa tanpa hak seperti membunuh semua manusia, menyelamatkan satu jiwa seperti menyelamatkan semua manusia.",
+                "Islam melarang kekerasan, terorisme, dan perundungan, serta memerintahkan menolong sesama tanpa memandang latar belakang.",
+                "QS Yunus: 40–41 mengajarkan bahwa iman adalah pilihan; tugas kita menyampaikan dengan baik, bukan memaksa.",
+                "Toleransi berarti menghormati keyakinan dan ibadah pemeluk agama lain tanpa mencampuradukkan akidah dan ibadah."
+              ]
+            },
+            {
+              "judul": "Moderasi beragama",
+              "poin": [
+                "Moderasi beragama (wasathiyah) adalah cara beragama yang adil dan seimbang, tidak berlebihan dan tidak meremehkan.",
+                "Empat indikatornya: komitmen kebangsaan, toleransi, antikekerasan, dan penerimaan terhadap tradisi/budaya lokal yang tidak bertentangan dengan syariat.",
+                "Contoh di sekolah: menghormati teman yang beribadah berbeda, bekerja sama dalam kegiatan sosial, dan menolak ajakan kekerasan."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "نَفْسًاۢ بِغَيْرِ — tanwin bertemu ب: iqlab.",
+                "مِنْهُمْ مَّنْ — mim sukun bertemu م: idgham mimi (mitslain).",
+                "مَّنْ يُّؤْمِنُ — nun sukun bertemu ي: idgham bighunnah.",
+                "مَّنْ لَّا — nun sukun bertemu ل: idgham bilaghunnah."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Studi kasus: kelompok membahas satu peristiwa kerukunan antarumat beragama di Indonesia dan menuliskan pelajaran yang bisa diambil.",
+            "Membuat poster \"Satu Nyawa Sangat Berharga\" berdasarkan QS Al-Ma'idah: 32.",
+            "Praktik tilawah QS Yunus: 40–41 dan menandai hukum nun sukun dan mim sukun.",
+            "Refleksi: bagaimana sikapku terhadap teman yang berbeda agama atau suku?"
+          ],
+          "soal": [
+            {
+              "tanya": "Menurut QS Al-Ma'idah: 32, memelihara kehidupan satu manusia seakan-akan…",
+              "pilihan": [
+                "mendapat pahala sedikit",
+                "memelihara kehidupan semua manusia",
+                "tidak berarti apa-apa",
+                "sama dengan bersedekah"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Kalimat \"Bagiku perbuatanku dan bagimu perbuatanmu\" terdapat dalam…",
+              "pilihan": [
+                "QS Yunus: 41",
+                "QS Yunus: 40",
+                "QS Al-Ma'idah: 32",
+                "QS Al-Hujurat: 13"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal مِنْهُمْ مَّنْ adalah…",
+              "pilihan": [
+                "ikhfa syafawi",
+                "izhar syafawi",
+                "idgham mimi",
+                "iqlab"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Berikut yang termasuk indikator moderasi beragama, kecuali…",
+              "pilihan": [
+                "komitmen kebangsaan",
+                "toleransi",
+                "antikekerasan",
+                "memaksakan pendapat kepada orang lain"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Contoh sikap toleransi yang benar adalah…",
+              "pilihan": [
+                "ikut beribadah di rumah ibadah agama lain",
+                "menjaga ketenangan saat tetangga beribadah",
+                "mengejek perayaan agama lain",
+                "menolak bertetangga dengan pemeluk agama lain"
+              ],
+              "kunci": 1
+            }
+          ]
+        },
+        {
+          "id": "11-5",
+          "no": 5,
+          "elemen": "Fikih",
+          "judul": "Muamalah dan Ekonomi Syariah",
+          "ringkasan": "Jual beli, riba, dan lembaga keuangan syariah.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan ketentuan jual beli dalam Islam: rukun, syarat, dan jual beli yang dilarang.",
+            "Menjelaskan pengertian dan macam-macam riba.",
+            "Mengidentifikasi akad dan lembaga keuangan syariah.",
+            "Menunjukkan sikap jujur dalam bertransaksi."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Baqarah [2]: 275 (penggalan)",
+              "arab": "وَاَحَلَّ اللّٰهُ الْبَيْعَ وَحَرَّمَ الرِّبٰواۗ",
+              "terjemah": "\"…Allah telah menghalalkan jual beli dan mengharamkan riba…\""
+            },
+            {
+              "judul": "QS An-Nisa' [4]: 29 (penggalan)",
+              "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تَأْكُلُوْٓا اَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ اِلَّآ اَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِّنْكُمْ",
+              "terjemah": "\"Wahai orang-orang yang beriman, janganlah kamu memakan harta sesamamu dengan cara yang batil (tidak benar), kecuali berupa perniagaan atas dasar suka sama suka di antara kamu.\""
+            },
+            {
+              "judul": "Jual beli",
+              "poin": [
+                "Rukun jual beli: penjual dan pembeli ('aqidain), barang dan alat tukar (ma'qud 'alaih), serta ijab kabul (sighat).",
+                "Syarat penting: barang suci, bermanfaat, milik penjual, dapat diserahkan, dan jelas; dilakukan atas dasar suka sama suka.",
+                "Jual beli yang dilarang: mengandung gharar (ketidakjelasan), maisir (judi/untung-untungan), penipuan, menimbun barang (ihtikar) agar harga naik, dan menjual barang haram."
+              ]
+            },
+            {
+              "judul": "Riba",
+              "poin": [
+                "Riba adalah tambahan yang disyaratkan dalam utang-piutang atau pertukaran barang sejenis yang tidak seimbang.",
+                "Macam riba: riba fadhl (tukar barang sejenis dengan takaran berbeda), riba nasi'ah (tambahan karena penundaan), riba qardh (tambahan dalam pinjaman), dan riba yad (berpisah sebelum serah terima).",
+                "Dampak riba: memberatkan peminjam, menumbuhkan sifat serakah, dan memperlebar kesenjangan."
+              ]
+            },
+            {
+              "judul": "Ekonomi dan lembaga keuangan syariah",
+              "poin": [
+                "Mudarabah: kerja sama modal dan keahlian dengan bagi hasil.",
+                "Musyarakah: kerja sama modal dari dua pihak atau lebih dengan bagi hasil.",
+                "Murabahah: jual beli dengan menyebutkan harga pokok dan keuntungan.",
+                "Ijarah: sewa-menyewa; wadi'ah: titipan.",
+                "Lembaga keuangan syariah: bank syariah, asuransi syariah, pegadaian syariah, dan BMT (Baitul Mal wat Tamwil)."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Simulasi pasar kelas: siswa mempraktikkan jual beli yang jujur lengkap dengan ijab kabul.",
+            "Studi kasus: bandingkan pinjaman berbunga dan pembiayaan murabahah untuk membeli sepeda motor.",
+            "Diskusi: apakah belanja daring dan pinjaman online yang ada di sekitar kita sudah sesuai prinsip syariah?",
+            "Refleksi: pernahkah aku tidak jujur saat berjual beli atau menitip belanja?"
+          ],
+          "soal": [
+            {
+              "tanya": "QS Al-Baqarah: 275 menyatakan bahwa Allah menghalalkan… dan mengharamkan…",
+              "pilihan": [
+                "sedekah – zakat",
+                "jual beli – riba",
+                "utang – sewa",
+                "wakaf – hibah"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Menimbun barang agar harganya naik disebut…",
+              "pilihan": [
+                "ihtikar",
+                "gharar",
+                "maisir",
+                "ijarah"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Tambahan yang disyaratkan karena penundaan pembayaran utang disebut riba…",
+              "pilihan": [
+                "fadhl",
+                "yad",
+                "nasi'ah",
+                "qardh"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Akad jual beli dengan menyebutkan harga pokok dan keuntungan disebut…",
+              "pilihan": [
+                "mudarabah",
+                "wadi'ah",
+                "musyarakah",
+                "murabahah"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Menurut QS An-Nisa': 29, perniagaan harus dilakukan atas dasar…",
+              "pilihan": [
+                "suka sama suka",
+                "paksaan",
+                "keuntungan sepihak",
+                "untung-untungan"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "11-6",
+          "no": 6,
+          "elemen": "Sejarah Peradaban Islam",
+          "judul": "Peradaban Islam Masa Modern",
+          "ringkasan": "Gerakan pembaruan dan tokoh-tokohnya.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan latar belakang munculnya gerakan pembaruan Islam pada masa modern.",
+            "Mengidentifikasi tokoh pembaruan dan gagasannya.",
+            "Menganalisis pengaruh gerakan pembaruan terhadap umat Islam di Indonesia.",
+            "Meneladani semangat tokoh pembaruan untuk memajukan umat."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Ar-Ra'd [13]: 11 (penggalan)",
+              "arab": "اِنَّ اللّٰهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتّٰى يُغَيِّرُوْا مَا بِاَنْفُسِهِمْۗ",
+              "terjemah": "\"…Sesungguhnya Allah tidak mengubah keadaan suatu kaum hingga mereka mengubah apa yang ada pada diri mereka…\""
+            },
+            {
+              "judul": "Latar belakang",
+              "poin": [
+                "Masa modern dalam sejarah Islam umumnya dihitung sejak sekitar tahun 1800 M, setelah dunia Islam tertinggal dan banyak wilayahnya dijajah bangsa Eropa.",
+                "Ekspedisi Napoleon ke Mesir (1798) menyadarkan umat Islam akan kemajuan ilmu dan teknologi Barat.",
+                "Muncul kesadaran untuk kembali kepada Al-Qur'an dan Sunah, membuka pintu ijtihad, serta memperbarui pendidikan."
+              ]
+            },
+            {
+              "judul": "Tokoh pembaruan",
+              "poin": [
+                "Muhammad bin Abdul Wahhab (Jazirah Arab): pemurnian tauhid dari syirik dan khurafat.",
+                "Jamaluddin al-Afghani: persatuan umat Islam (pan-Islamisme) melawan penjajahan.",
+                "Muhammad Abduh (Mesir): pembaruan pendidikan dan pentingnya akal serta ijtihad.",
+                "Muhammad Rasyid Ridha (Mesir): melanjutkan gagasan Abduh melalui majalah Al-Manar.",
+                "Sayyid Ahmad Khan (India): mendirikan lembaga pendidikan modern di Aligarh.",
+                "Muhammad Iqbal: penyair dan pemikir yang gagasannya mendorong berdirinya Pakistan."
+              ]
+            },
+            {
+              "judul": "Pengaruh di Indonesia",
+              "poin": [
+                "Gagasan pembaruan sampai ke Nusantara melalui jamaah haji, pelajar di Timur Tengah, dan majalah seperti Al-Manar.",
+                "Lahir organisasi pembaruan seperti Muhammadiyah (1912, KH Ahmad Dahlan), Al-Irsyad (1914), dan Persatuan Islam (1923).",
+                "Berkembang madrasah dan sekolah Islam modern yang memadukan ilmu agama dan ilmu umum."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Peta konsep: hubungkan setiap tokoh pembaruan dengan negara asal dan gagasan utamanya.",
+            "Presentasi kelompok: satu organisasi Islam di Indonesia yang dipengaruhi gerakan pembaruan.",
+            "Diskusi: \"Allah tidak mengubah keadaan suatu kaum…\" — perubahan apa yang perlu dimulai dari diri pelajar muslim hari ini?",
+            "Refleksi: satu kebiasaan apa yang akan kuubah untuk menjadi lebih baik?"
+          ],
+          "soal": [
+            {
+              "tanya": "Peristiwa yang menyadarkan umat Islam akan kemajuan Barat pada akhir abad ke-18 adalah…",
+              "pilihan": [
+                "Perang Salib",
+                "Ekspedisi Napoleon ke Mesir",
+                "Runtuhnya Baghdad",
+                "Berdirinya Turki Usmani"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Tokoh pembaruan yang menggagas pan-Islamisme adalah…",
+              "pilihan": [
+                "Jamaluddin al-Afghani",
+                "Muhammad Iqbal",
+                "Sayyid Ahmad Khan",
+                "Rasyid Ridha"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Majalah Al-Manar diterbitkan oleh…",
+              "pilihan": [
+                "Muhammad Abduh saja",
+                "Muhammad bin Abdul Wahhab",
+                "Muhammad Rasyid Ridha",
+                "KH Ahmad Dahlan"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Muhammadiyah didirikan oleh KH Ahmad Dahlan pada tahun…",
+              "pilihan": [
+                "1926",
+                "1923",
+                "1914",
+                "1912"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "QS Ar-Ra'd: 11 mengajarkan bahwa perubahan keadaan suatu kaum dimulai dari…",
+              "pilihan": [
+                "bantuan negara lain",
+                "diri mereka sendiri",
+                "pemimpin saja",
+                "keberuntungan"
+              ],
+              "kunci": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tingkat": 12,
+      "fase": "F",
+      "bab": [
+        {
+          "id": "12-1",
+          "no": 1,
+          "elemen": "Al-Qur'an dan Hadis",
+          "judul": "Ilmu Pengetahuan dan Teknologi",
+          "ringkasan": "QS Al-Mujadilah: 11 dan Ar-Rahman: 33; kewajiban menuntut ilmu.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS Ar-Rahman: 33 dengan tartil sesuai hukum tajwid.",
+            "Menganalisis kandungan QS Al-Mujadilah: 11 dan Ar-Rahman: 33 tentang ilmu pengetahuan dan teknologi.",
+            "Menjelaskan kewajiban dan adab menuntut ilmu.",
+            "Menunjukkan semangat belajar dan memanfaatkan teknologi secara bertanggung jawab."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Al-Mujadilah [58]: 11 (penggalan)",
+              "arab": "يَرْفَعِ اللّٰهُ الَّذِيْنَ اٰمَنُوْا مِنْكُمْۙ وَالَّذِيْنَ اُوْتُوا الْعِلْمَ دَرَجٰتٍۗ",
+              "terjemah": "\"…niscaya Allah akan mengangkat orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat…\""
+            },
+            {
+              "judul": "QS Ar-Rahman [55]: 33",
+              "arab": "يٰمَعْشَرَ الْجِنِّ وَالْاِنْسِ اِنِ اسْتَطَعْتُمْ اَنْ تَنْفُذُوْا مِنْ اَقْطَارِ السَّمٰوٰتِ وَالْاَرْضِ فَانْفُذُوْاۗ لَا تَنْفُذُوْنَ اِلَّا بِسُلْطٰنٍۚ",
+              "terjemah": "\"Wahai golongan jin dan manusia, jika kamu sanggup menembus penjuru langit dan bumi, tembuslah. Kamu tidak akan mampu menembusnya, kecuali dengan kekuatan (dari Allah).\""
+            },
+            {
+              "judul": "Hadis riwayat Ibnu Majah",
+              "arab": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+              "terjemah": "\"Menuntut ilmu itu wajib atas setiap muslim.\""
+            },
+            {
+              "judul": "Kandungan ayat dan hadis",
+              "poin": [
+                "Allah mengangkat derajat orang yang beriman dan berilmu; iman dan ilmu harus berjalan bersama.",
+                "QS Ar-Rahman: 33 menantang manusia menembus penjuru langit dan bumi. Banyak ulama memahami \"sulthan\" sebagai kekuatan, termasuk ilmu dan teknologi, yang semuanya berasal dari Allah.",
+                "Menuntut ilmu wajib bagi setiap muslim, laki-laki maupun perempuan, sepanjang hayat.",
+                "Ilmu yang bermanfaat adalah ilmu yang diamalkan dan digunakan untuk kebaikan, bukan untuk merusak."
+              ]
+            },
+            {
+              "judul": "Adab menuntut ilmu dan bermedia digital",
+              "poin": [
+                "Meluruskan niat karena Allah, menghormati guru, sabar, dan tekun.",
+                "Mencatat dan mengulang pelajaran, serta mengamalkan ilmu.",
+                "Memanfaatkan internet dan kecerdasan buatan untuk belajar, dengan tetap jujur (tidak menyontek dan menyebut sumber).",
+                "Memeriksa kebenaran informasi dan menghindari konten yang merusak."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "مِنْكُمْ — nun sukun bertemu ك: ikhfa haqiqi.",
+                "اَنْ تَنْفُذُوْا — nun sukun bertemu ت: ikhfa haqiqi.",
+                "الْجِنِّ — alif lam bertemu ج: alif lam qamariah.",
+                "السَّمٰوٰتِ — alif lam bertemu س: alif lam syamsiah."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Proyek kelompok: cari satu penemuan teknologi modern lalu kaitkan dengan ayat Al-Qur'an atau tokoh ilmuwan muslim yang relevan.",
+            "Diskusi: bagaimana memakai kecerdasan buatan untuk belajar tanpa melanggar kejujuran akademik?",
+            "Praktik tilawah QS Ar-Rahman: 33 dan menandai bacaan ikhfa.",
+            "Refleksi: ilmu apa yang ingin kudalami setelah lulus, dan bagaimana ilmu itu bisa bermanfaat bagi orang lain?"
+          ],
+          "soal": [
+            {
+              "tanya": "Menurut QS Al-Mujadilah: 11, Allah mengangkat derajat…",
+              "pilihan": [
+                "orang yang kaya",
+                "orang yang beriman dan berilmu",
+                "orang yang berkuasa",
+                "orang yang terkenal"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "QS Ar-Rahman: 33 menyatakan bahwa manusia tidak dapat menembus penjuru langit dan bumi kecuali dengan…",
+              "pilihan": [
+                "kekuatan (sulthan)",
+                "keberuntungan",
+                "harta",
+                "jumlah yang banyak"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Hadis \"Menuntut ilmu itu wajib atas setiap muslim\" diriwayatkan oleh…",
+              "pilihan": [
+                "Bukhari",
+                "Muslim",
+                "Ibnu Majah",
+                "Abu Dawud"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal اَنْ تَنْفُذُوْا adalah…",
+              "pilihan": [
+                "izhar halqi",
+                "iqlab",
+                "idgham bighunnah",
+                "ikhfa haqiqi"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Sikap yang tepat dalam memanfaatkan teknologi untuk belajar adalah…",
+              "pilihan": [
+                "menyalin jawaban tanpa memahami",
+                "jujur, menyebut sumber, dan memeriksa kebenaran informasi",
+                "menyebarkan informasi tanpa dicek",
+                "hanya memakai gawai untuk hiburan"
+              ],
+              "kunci": 1
+            }
+          ]
+        },
+        {
+          "id": "12-2",
+          "no": 2,
+          "elemen": "Akidah",
+          "judul": "Iman kepada Hari Akhir, Qada, dan Qadar",
+          "ringkasan": "Tanda kiamat, alam akhirat, ikhtiar, dan tawakal.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian iman kepada hari akhir, tanda-tanda kiamat, dan tahapan alam akhirat.",
+            "Menjelaskan pengertian qada dan qadar serta hubungannya dengan ikhtiar dan tawakal.",
+            "Menunjukkan perilaku yang mencerminkan iman kepada hari akhir serta qada dan qadar."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Az-Zalzalah [99]: 7–8",
+              "arab": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ",
+              "terjemah": "\"Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya. Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.\""
+            },
+            {
+              "judul": "QS Al-Qamar [54]: 49",
+              "arab": "اِنَّا كُلَّ شَيْءٍ خَلَقْنٰهُ بِقَدَرٍ",
+              "terjemah": "\"Sesungguhnya Kami menciptakan segala sesuatu sesuai ukuran.\""
+            },
+            {
+              "judul": "Iman kepada hari akhir",
+              "poin": [
+                "Hari akhir adalah hari berakhirnya kehidupan dunia dan dimulainya kehidupan akhirat yang kekal.",
+                "Tanda kiamat kecil (sughra): ilmu agama berkurang, kebodohan merajalela, amanah disia-siakan, dan banyak orang berlomba meninggikan bangunan.",
+                "Tanda kiamat besar (kubra): munculnya Dajjal, turunnya Nabi Isa a.s., keluarnya Ya'juj dan Ma'juj, matahari terbit dari barat, dan lain-lain.",
+                "Tahapan alam akhirat: alam barzakh, yaumul ba'ats (kebangkitan), yaumul mahsyar (dikumpulkan), yaumul hisab (perhitungan), mizan (timbangan amal), shirath, lalu surga atau neraka."
+              ]
+            },
+            {
+              "judul": "Qada dan qadar",
+              "poin": [
+                "Qada adalah ketetapan Allah sejak zaman azali; qadar adalah perwujudan ketetapan itu sesuai ukuran yang dikehendaki Allah.",
+                "Takdir mubram: takdir yang pasti dan tidak bisa diubah, misalnya kematian.",
+                "Takdir muallaq: takdir yang berkaitan dengan usaha manusia, misalnya kepandaian dan kesehatan.",
+                "Sikap yang benar: berikhtiar maksimal, berdoa, lalu bertawakal; bersyukur saat berhasil dan sabar saat gagal."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "فَمَنْ يَّعْمَلْ — nun sukun bertemu ي: idgham bighunnah.",
+                "ذَرَّةٍ خَيْرًا — tanwin bertemu خ: izhar halqi.",
+                "خَيْرًا يَّرَهٗ — tanwin bertemu ي: idgham bighunnah.",
+                "ذَرَّةٍ شَرًّا — tanwin bertemu ش: ikhfa haqiqi."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Peta alur: buat diagram tahapan alam akhirat dari alam barzakh sampai surga/neraka.",
+            "Diskusi kasus: \"Aku sudah belajar keras tapi nilai ujianku rendah.\" Bagaimana sikap yang benar menurut iman kepada qada dan qadar?",
+            "Jurnal amal sepekan: catat satu kebaikan kecil setiap hari sebagai pengingat QS Az-Zalzalah: 7–8.",
+            "Refleksi: bekal apa yang sudah kusiapkan untuk kehidupan akhirat?"
+          ],
+          "soal": [
+            {
+              "tanya": "Menurut QS Az-Zalzalah: 7–8, amal sekecil zarah pun akan…",
+              "pilihan": [
+                "dilupakan",
+                "dilihat balasannya",
+                "dihapus",
+                "tidak dihitung"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Tahapan ketika manusia dibangkitkan dari kubur disebut…",
+              "pilihan": [
+                "yaumul ba'ats",
+                "yaumul hisab",
+                "yaumul mizan",
+                "alam barzakh"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Takdir yang berkaitan dengan usaha manusia disebut takdir…",
+              "pilihan": [
+                "mubram",
+                "azali",
+                "muallaq",
+                "qadim"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal ذَرَّةٍ شَرًّا adalah…",
+              "pilihan": [
+                "izhar halqi",
+                "idgham bighunnah",
+                "iqlab",
+                "ikhfa haqiqi"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Sikap yang benar setelah berikhtiar dan berdoa adalah…",
+              "pilihan": [
+                "bertawakal kepada Allah",
+                "menyalahkan takdir",
+                "berhenti berusaha",
+                "iri kepada yang berhasil"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "12-3",
+          "no": 3,
+          "elemen": "Akhlak",
+          "judul": "Berbakti kepada Orang Tua dan Guru",
+          "ringkasan": "QS Luqman: 13–14 dan Al-Isra: 23.",
+          "lengkap": true,
+          "tujuan": [
+            "Membaca QS Luqman: 13–14 dengan tartil sesuai hukum tajwid.",
+            "Menjelaskan kewajiban berbakti kepada orang tua (birrul walidain) dan hormat kepada guru.",
+            "Membiasakan perkataan dan perbuatan yang santun kepada orang tua dan guru."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Luqman [31]: 13",
+              "arab": "وَاِذْ قَالَ لُقْمٰنُ لِابْنِهٖ وَهُوَ يَعِظُهٗ يٰبُنَيَّ لَا تُشْرِكْ بِاللّٰهِ ۗاِنَّ الشِّرْكَ لَظُلْمٌ عَظِيْمٌ",
+              "terjemah": "\"(Ingatlah) ketika Luqman berkata kepada anaknya, saat dia menasihatinya, 'Wahai anakku, janganlah mempersekutukan Allah! Sesungguhnya mempersekutukan (Allah) itu benar-benar kezaliman yang besar.'\""
+            },
+            {
+              "judul": "QS Luqman [31]: 14",
+              "arab": "وَوَصَّيْنَا الْاِنْسَانَ بِوَالِدَيْهِۚ حَمَلَتْهُ اُمُّهٗ وَهْنًا عَلٰى وَهْنٍ وَّفِصٰلُهٗ فِيْ عَامَيْنِ اَنِ اشْكُرْ لِيْ وَلِوَالِدَيْكَۗ اِلَيَّ الْمَصِيْرُ",
+              "terjemah": "\"Kami mewasiatkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah dan menyapihnya dalam dua tahun. (Wasiat Kami,) 'Bersyukurlah kepada-Ku dan kepada kedua orang tuamu.' Hanya kepada-Ku (kamu) kembali.\""
+            },
+            {
+              "judul": "QS Al-Isra [17]: 23 (penggalan)",
+              "arab": "فَلَا تَقُلْ لَّهُمَآ اُفٍّ وَّلَا تَنْهَرْهُمَا وَقُلْ لَّهُمَا قَوْلًا كَرِيْمًا",
+              "terjemah": "\"…janganlah engkau mengatakan kepada keduanya perkataan 'ah' dan janganlah engkau membentak keduanya, serta ucapkanlah kepada keduanya perkataan yang baik.\""
+            },
+            {
+              "judul": "Kandungan ayat",
+              "poin": [
+                "Nasihat pertama Luqman adalah tauhid: jangan menyekutukan Allah, karena syirik adalah kezaliman terbesar.",
+                "Allah mewasiatkan berbakti kepada orang tua, terutama ibu yang mengandung dalam keadaan lemah dan menyusui hingga dua tahun.",
+                "Bersyukur kepada Allah harus diiringi bersyukur kepada orang tua.",
+                "Dilarang berkata \"ah\" (kata yang menunjukkan kesal) dan membentak orang tua; wajib berkata dengan lemah lembut."
+              ]
+            },
+            {
+              "judul": "Wujud berbakti",
+              "poin": [
+                "Kepada orang tua: menaati perintah yang baik, membantu pekerjaan rumah, mendoakan, dan tetap berbuat baik walau berbeda pendapat.",
+                "Setelah orang tua wafat: mendoakan, melunasi utang dan wasiatnya, serta menyambung silaturahmi dengan kerabat dan sahabat mereka.",
+                "Kepada guru: menghormati, mendengarkan saat menjelaskan, berkata santun (termasuk dalam pesan WhatsApp), dan mendoakannya."
+              ]
+            },
+            {
+              "judul": "Tajwid",
+              "poin": [
+                "لَظُلْمٌ عَظِيْمٌ — tanwin bertemu ع: izhar halqi.",
+                "وَهْنٍ وَّفِصٰلُهٗ — tanwin bertemu و: idgham bighunnah.",
+                "اُفٍّ وَّلَا — tanwin bertemu و: idgham bighunnah.",
+                "قَوْلًا كَرِيْمًا — tanwin bertemu ك: ikhfa haqiqi."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Tugas rumah: tulis surat terima kasih untuk orang tua, lalu ceritakan reaksi mereka (bila berkenan).",
+            "Latihan menulis pesan WhatsApp yang santun kepada guru untuk izin tidak masuk sekolah.",
+            "Praktik tilawah QS Luqman: 13–14 dan menandai hukum tajwidnya.",
+            "Refleksi: kapan terakhir aku membantah orang tua? Bagaimana seharusnya aku bersikap?"
+          ],
+          "soal": [
+            {
+              "tanya": "Nasihat pertama Luqman kepada anaknya dalam QS Luqman: 13 adalah…",
+              "pilihan": [
+                "rajin belajar",
+                "jangan menyekutukan Allah",
+                "berbakti kepada orang tua",
+                "rajin bersedekah"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Menurut QS Luqman: 14, ibu menyapih anaknya dalam waktu…",
+              "pilihan": [
+                "dua tahun",
+                "satu tahun",
+                "tiga tahun",
+                "enam bulan"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "QS Al-Isra: 23 melarang anak untuk…",
+              "pilihan": [
+                "menasihati orang tua",
+                "bekerja",
+                "berkata \"ah\" dan membentak orang tua",
+                "bertanya kepada orang tua"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Hukum bacaan pada lafal لَظُلْمٌ عَظِيْمٌ adalah…",
+              "pilihan": [
+                "ikhfa haqiqi",
+                "idgham bighunnah",
+                "iqlab",
+                "izhar halqi"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Cara berbakti kepada orang tua yang sudah wafat adalah…",
+              "pilihan": [
+                "mendoakan dan menyambung silaturahmi dengan kerabat mereka",
+                "melupakan mereka",
+                "menjual seluruh peninggalan",
+                "tidak ada yang bisa dilakukan"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "12-4",
+          "no": 4,
+          "elemen": "Fikih",
+          "judul": "Pernikahan dalam Islam",
+          "ringkasan": "Rukun, syarat, hikmah, dan UU Perkawinan di Indonesia.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian, tujuan, dan hukum pernikahan dalam Islam.",
+            "Menjelaskan rukun dan syarat nikah serta wanita yang haram dinikahi.",
+            "Menjelaskan ketentuan pernikahan menurut peraturan di Indonesia.",
+            "Menunjukkan sikap bertanggung jawab dalam mempersiapkan masa depan."
+          ],
+          "bagian": [
+            {
+              "judul": "QS Ar-Rum [30]: 21 (penggalan)",
+              "arab": "وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةًۗ",
+              "terjemah": "\"Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang…\""
+            },
+            {
+              "judul": "Pengertian, tujuan, dan hukum",
+              "poin": [
+                "Nikah adalah akad yang menghalalkan hubungan suami istri untuk membentuk keluarga yang sakinah, mawaddah, dan rahmah.",
+                "Tujuan: menjalankan sunah Rasul, menjaga kehormatan, melanjutkan keturunan, dan membangun ketenteraman.",
+                "Hukum nikah bergantung keadaan: wajib, sunah, mubah, makruh, atau haram (misalnya bila berniat menyakiti pasangan)."
+              ]
+            },
+            {
+              "judul": "Rukun dan syarat",
+              "poin": [
+                "Rukun nikah: calon suami, calon istri, wali nikah, dua orang saksi, dan ijab kabul.",
+                "Mahar (maskawin) wajib diberikan suami kepada istri, tetapi bukan termasuk rukun nikah.",
+                "Wanita yang haram dinikahi (mahram) antara lain karena nasab (ibu, saudara perempuan, bibi), persusuan, dan perkawinan (mertua, anak tiri tertentu)."
+              ]
+            },
+            {
+              "judul": "Pernikahan menurut peraturan di Indonesia",
+              "poin": [
+                "Diatur dalam UU No. 1 Tahun 1974 tentang Perkawinan yang diubah dengan UU No. 16 Tahun 2019, serta Kompilasi Hukum Islam (KHI).",
+                "Usia minimal menikah bagi laki-laki dan perempuan adalah 19 tahun.",
+                "Pernikahan harus dicatat oleh petugas pencatat nikah di Kantor Urusan Agama (KUA) agar memiliki kekuatan hukum.",
+                "Pernikahan usia dini berisiko bagi kesehatan, pendidikan, dan ekonomi keluarga; pelajar sebaiknya fokus menyiapkan ilmu dan kemandirian."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Peta konsep: rukun nikah, syarat, dan contoh masing-masing.",
+            "Diskusi: mengapa negara menetapkan usia minimal 19 tahun dan mewajibkan pencatatan pernikahan?",
+            "Wawancara (opsional): tanyakan kepada orang tua atau kerabat tentang persiapan sebelum menikah.",
+            "Refleksi: apa yang perlu kusiapkan sejak sekarang untuk menjadi pribadi yang bertanggung jawab?"
+          ],
+          "soal": [
+            {
+              "tanya": "Berikut yang bukan termasuk rukun nikah adalah…",
+              "pilihan": [
+                "wali nikah",
+                "mahar",
+                "dua orang saksi",
+                "ijab kabul"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Menurut UU No. 16 Tahun 2019, usia minimal menikah bagi laki-laki dan perempuan adalah…",
+              "pilihan": [
+                "19 tahun",
+                "16 tahun",
+                "17 tahun",
+                "21 tahun"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Tujuan pernikahan menurut QS Ar-Rum: 21 adalah agar tercipta…",
+              "pilihan": [
+                "kekayaan",
+                "kekuasaan",
+                "ketenteraman, cinta, dan kasih sayang",
+                "keturunan yang banyak saja"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Lembaga yang mencatat pernikahan umat Islam di Indonesia adalah…",
+              "pilihan": [
+                "Pengadilan Negeri",
+                "Kantor Kelurahan",
+                "Dinas Kependudukan",
+                "Kantor Urusan Agama (KUA)"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Hukum menikah bagi orang yang berniat menyakiti pasangannya adalah…",
+              "pilihan": [
+                "haram",
+                "sunah",
+                "wajib",
+                "mubah"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "12-5",
+          "no": 5,
+          "elemen": "Fikih",
+          "judul": "Ketentuan Waris (Mawaris)",
+          "ringkasan": "Ahli waris, bagian-bagiannya, dan contoh perhitungan.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan pengertian dan dalil ilmu mawaris.",
+            "Menjelaskan sebab, penghalang, dan kewajiban sebelum harta waris dibagi.",
+            "Mengidentifikasi ahli waris dan bagian-bagiannya (furudul muqaddarah).",
+            "Menghitung pembagian waris sederhana."
+          ],
+          "bagian": [
+            {
+              "judul": "QS An-Nisa' [4]: 11 (penggalan)",
+              "arab": "يُوْصِيْكُمُ اللّٰهُ فِيْٓ اَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْاُنْثَيَيْنِ",
+              "terjemah": "\"Allah mensyariatkan (mewajibkan) kepadamu tentang (pembagian warisan untuk) anak-anakmu, (yaitu) bagian seorang anak laki-laki sama dengan bagian dua orang anak perempuan…\""
+            },
+            {
+              "judul": "Ketentuan dasar",
+              "poin": [
+                "Mawaris adalah ilmu tentang pembagian harta peninggalan orang yang wafat kepada ahli warisnya.",
+                "Sebab mendapat warisan: hubungan kekerabatan (nasab), pernikahan, dan wala' (memerdekakan budak).",
+                "Penghalang mendapat warisan: membunuh pewaris, berbeda agama, dan perbudakan.",
+                "Sebelum dibagi, harta digunakan untuk: biaya pengurusan jenazah, melunasi utang, dan menunaikan wasiat (paling banyak 1/3 harta)."
+              ]
+            },
+            {
+              "judul": "Bagian-bagian tertentu (furudul muqaddarah)",
+              "poin": [
+                "Bagian yang ditetapkan Al-Qur'an: 1/2, 1/4, 1/8, 2/3, 1/3, dan 1/6.",
+                "Suami: 1/2 bila tidak ada anak; 1/4 bila ada anak.",
+                "Istri: 1/4 bila tidak ada anak; 1/8 bila ada anak.",
+                "Anak perempuan: 1/2 bila seorang diri; 2/3 bila dua orang atau lebih (bila tidak ada anak laki-laki).",
+                "Ibu: 1/6 bila ada anak; 1/3 bila tidak ada anak dan tidak ada beberapa saudara.",
+                "Anak laki-laki menjadi ashabah (menerima sisa); bila bersama anak perempuan, sisa dibagi 2 : 1."
+              ]
+            },
+            {
+              "judul": "Contoh perhitungan",
+              "poin": [
+                "Seorang ayah wafat meninggalkan harta Rp120.000.000 (sudah dikurangi biaya jenazah, utang, dan wasiat). Ahli warisnya: istri, 1 anak laki-laki, dan 1 anak perempuan.",
+                "Istri mendapat 1/8 karena ada anak: 1/8 × Rp120.000.000 = Rp15.000.000.",
+                "Sisa Rp105.000.000 dibagi untuk anak dengan perbandingan laki-laki : perempuan = 2 : 1 (3 bagian).",
+                "Anak laki-laki: 2/3 × Rp105.000.000 = Rp70.000.000. Anak perempuan: 1/3 × Rp105.000.000 = Rp35.000.000.",
+                "Perbedaan bagian laki-laki dan perempuan berkaitan dengan tanggung jawab laki-laki menafkahi keluarga."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Latihan hitung berpasangan: guru memberikan tiga kasus pembagian waris sederhana.",
+            "Diskusi: mengapa utang harus dilunasi sebelum harta waris dibagi?",
+            "Membuat tabel ringkas ahli waris dan bagiannya untuk ditempel di buku catatan.",
+            "Refleksi: bagaimana ilmu mawaris dapat mencegah perselisihan dalam keluarga?"
+          ],
+          "soal": [
+            {
+              "tanya": "Bagian istri bila pewaris meninggalkan anak adalah…",
+              "pilihan": [
+                "1/4",
+                "1/8",
+                "1/2",
+                "1/6"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Berikut yang menjadi penghalang mendapat warisan adalah…",
+              "pilihan": [
+                "membunuh pewaris",
+                "tinggal di kota lain",
+                "masih kecil",
+                "belum menikah"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Wasiat yang boleh ditunaikan dari harta peninggalan paling banyak…",
+              "pilihan": [
+                "1/2 harta",
+                "seluruh harta",
+                "1/3 harta",
+                "1/4 harta"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Harta Rp90.000.000 dibagi untuk 1 anak laki-laki dan 1 anak perempuan saja. Bagian anak laki-laki adalah…",
+              "pilihan": [
+                "Rp45.000.000",
+                "Rp30.000.000",
+                "Rp50.000.000",
+                "Rp60.000.000"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "Bagian suami bila istri yang wafat tidak meninggalkan anak adalah…",
+              "pilihan": [
+                "1/2",
+                "1/4",
+                "1/8",
+                "1/3"
+              ],
+              "kunci": 0
+            }
+          ]
+        },
+        {
+          "id": "12-6",
+          "no": 6,
+          "elemen": "Sejarah Peradaban Islam",
+          "judul": "Perkembangan Islam di Indonesia",
+          "ringkasan": "Wali Songo, kerajaan Islam, dan organisasi Islam.",
+          "lengkap": true,
+          "tujuan": [
+            "Menjelaskan teori masuknya Islam ke Nusantara.",
+            "Menjelaskan peran Wali Songo dan kerajaan-kerajaan Islam dalam penyebaran Islam.",
+            "Menganalisis peran organisasi Islam dalam perjuangan dan pembangunan bangsa.",
+            "Meneladani cara dakwah yang damai dan bijaksana."
+          ],
+          "bagian": [
+            {
+              "judul": "QS An-Nahl [16]: 125 (penggalan)",
+              "arab": "اُدْعُ اِلٰى سَبِيْلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِيْ هِيَ اَحْسَنُۗ",
+              "terjemah": "\"Serulah (manusia) ke jalan Tuhanmu dengan hikmah dan pengajaran yang baik serta debatlah mereka dengan cara yang lebih baik…\""
+            },
+            {
+              "judul": "Teori masuknya Islam",
+              "poin": [
+                "Teori Gujarat (India): dikemukakan antara lain oleh Snouck Hurgronje; Islam dibawa pedagang Gujarat sekitar abad ke-13.",
+                "Teori Makkah/Arab: didukung Buya Hamka; Islam datang langsung dari Arab sejak abad ke-7.",
+                "Teori Persia: dikemukakan Hoesein Djajadiningrat, berdasarkan kesamaan tradisi seperti peringatan 10 Muharram.",
+                "Teori Cina: Islam dibawa pedagang dan perantau muslim dari Cina.",
+                "Saluran penyebaran: perdagangan, pernikahan, pendidikan (pesantren), tasawuf, serta seni dan budaya."
+              ]
+            },
+            {
+              "judul": "Wali Songo dan kerajaan Islam",
+              "poin": [
+                "Wali Songo berdakwah di Jawa dengan cara damai dan menyesuaikan budaya lokal: Maulana Malik Ibrahim, Sunan Ampel, Sunan Bonang, Sunan Drajat, Sunan Giri, Sunan Kalijaga, Sunan Kudus, Sunan Muria, dan Sunan Gunung Jati.",
+                "Contoh dakwah melalui budaya: Sunan Kalijaga memakai wayang dan tembang; Sunan Kudus menghormati budaya setempat.",
+                "Kerajaan Islam: Samudera Pasai (Aceh), Demak (kerajaan Islam pertama di Jawa, Raden Patah), Aceh Darussalam, Mataram Islam, Banten, Cirebon, Gowa-Tallo, Ternate dan Tidore."
+              ]
+            },
+            {
+              "judul": "Organisasi Islam",
+              "poin": [
+                "Sarekat Islam: berawal dari perkumpulan pedagang muslim, kemudian menjadi gerakan politik melawan penjajahan.",
+                "Muhammadiyah (1912, KH Ahmad Dahlan, Yogyakarta): pendidikan, kesehatan, dan pembaruan.",
+                "Nahdlatul Ulama (1926, KH Hasyim Asy'ari, Surabaya): pesantren dan tradisi keilmuan ulama. Resolusi Jihad NU pada 22 Oktober 1945 kini diperingati sebagai Hari Santri.",
+                "Organisasi lain: Persatuan Islam (1923), Al-Irsyad (1914), Al-Washliyah (1930), dan Majelis Ulama Indonesia (1975).",
+                "Umat Islam berperan besar dalam perjuangan kemerdekaan dan pembangunan bangsa, misalnya di bidang pendidikan dan sosial."
+              ]
+            }
+          ],
+          "aktivitas": [
+            "Peta sebaran: tandai lokasi makam/pusat dakwah Wali Songo dan kerajaan Islam di peta Indonesia.",
+            "Presentasi kelompok: satu organisasi Islam beserta amal usahanya di daerahmu.",
+            "Diskusi: bagaimana cara berdakwah di media sosial yang sesuai QS An-Nahl: 125?",
+            "Refleksi: nilai apa dari dakwah Wali Songo yang bisa kuterapkan saat mengajak teman kepada kebaikan?"
+          ],
+          "soal": [
+            {
+              "tanya": "Teori yang menyatakan Islam masuk ke Indonesia langsung dari Arab didukung oleh…",
+              "pilihan": [
+                "Snouck Hurgronje",
+                "Buya Hamka",
+                "Hoesein Djajadiningrat",
+                "Raden Patah"
+              ],
+              "kunci": 1
+            },
+            {
+              "tanya": "Wali Songo yang berdakwah menggunakan wayang dan tembang adalah…",
+              "pilihan": [
+                "Sunan Kalijaga",
+                "Sunan Ampel",
+                "Sunan Giri",
+                "Maulana Malik Ibrahim"
+              ],
+              "kunci": 0
+            },
+            {
+              "tanya": "Kerajaan Islam pertama di Pulau Jawa adalah…",
+              "pilihan": [
+                "Mataram Islam",
+                "Banten",
+                "Demak",
+                "Cirebon"
+              ],
+              "kunci": 2
+            },
+            {
+              "tanya": "Nahdlatul Ulama didirikan oleh KH Hasyim Asy'ari pada tahun…",
+              "pilihan": [
+                "1912",
+                "1923",
+                "1945",
+                "1926"
+              ],
+              "kunci": 3
+            },
+            {
+              "tanya": "QS An-Nahl: 125 memerintahkan berdakwah dengan cara…",
+              "pilihan": [
+                "hikmah dan pengajaran yang baik",
+                "paksaan",
+                "kekerasan",
+                "ancaman"
+              ],
+              "kunci": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

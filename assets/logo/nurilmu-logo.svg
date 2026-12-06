@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120" role="img" aria-label="Logo NurIlmu">
+  <rect x="0" y="0" width="120" height="120" rx="30" fill="#0E6B4F"/>
+  <path d="M60 94 C48 86 34 84 22 86 L22 48 C34 46 48 48 60 56 Z" fill="#FFFFFF"/>
+  <path d="M60 94 C72 86 86 84 98 86 L98 48 C86 46 72 48 60 56 Z" fill="#E3F1EA"/>
+  <rect x="51" y="17" width="18" height="18" fill="#D9A23A"/>
+  <rect x="51" y="17" width="18" height="18" fill="#D9A23A" transform="rotate(45 60 26)"/>
+  <circle cx="60" cy="26" r="4.5" fill="#0E6B4F"/>
+</svg>
