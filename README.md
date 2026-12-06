@@ -13,6 +13,28 @@ Aplikasi Android dan Windows sederhana untuk satu guru Pendidikan Agama Islam & 
 Semua data tersimpan di perangkat masing-masing (SQLite), tanpa server atau internet.
 Data di HP dan di laptop **terpisah** (tidak tersinkron).
 
+## Tampilan
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-splash.png" width="200" alt="Splash screen"><br><sub>Splash screen</sub></td>
+    <td align="center"><img src="docs/screenshots/02-beranda.png" width="200" alt="Beranda"><br><sub>Beranda</sub></td>
+    <td align="center"><img src="docs/screenshots/03-materi.png" width="200" alt="Daftar materi"><br><sub>Daftar materi</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04-detail-materi.png" width="200" alt="Detail materi"><br><sub>Detail materi</sub></td>
+    <td align="center"><img src="docs/screenshots/05-absensi.png" width="200" alt="Isi absensi"><br><sub>Isi absensi</sub></td>
+    <td align="center"><img src="docs/screenshots/06-rekap.png" width="200" alt="Rekap absensi"><br><sub>Rekap absensi</sub></td>
+  </tr>
+</table>
+
+**Versi laptop (Windows)** — menu samping otomatis muncul di layar lebar:
+
+<img src="docs/screenshots/07-laptop-beranda.png" width="49%" alt="Beranda versi laptop"> <img src="docs/screenshots/08-laptop-materi.png" width="49%" alt="Detail materi versi laptop">
+
+<sub>Screenshot memakai data contoh (nama siswa fiktif). Dibuat ulang dengan
+`flutter test tool/screenshots_test.dart --update-goldens`.</sub>
+
 ## Menjalankan
 
 ```bash
