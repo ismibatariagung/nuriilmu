@@ -27,7 +27,8 @@ class _MateriDetailScreenState extends State<MateriDetailScreen> {
         appBar: AppBar(
           backgroundColor: AppColors.green,
           foregroundColor: Colors.white,
-          titleTextStyle: const TextStyle(
+          // Ikuti tipografi tema agar hurufnya sama dengan teks lain.
+          titleTextStyle: Theme.of(context).textTheme.labelLarge?.copyWith(
             fontSize: 13,
             fontWeight: FontWeight.w700,
             color: AppColors.mint,
@@ -173,7 +174,8 @@ class _TabMateri extends StatelessWidget {
                   ),
                 ),
                 if (b.arab != null) ...[
-                  const SizedBox(height: 8),
+                  // Ruang ekstra: tanda waqaf Amiri menjulang di atas baris.
+                  const SizedBox(height: 22),
                   ArabicText(b.arab!),
                 ],
                 if (b.terjemah != null) ...[

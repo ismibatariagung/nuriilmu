@@ -300,15 +300,28 @@ class _BerandaScreenState extends State<BerandaScreen> {
                       : AppColors.greenDark,
                   borderRadius: BorderRadius.circular(99),
                 ),
-                child: Text(
-                  '${k.nama} · ${_sudah.contains(k.id) ? 'sudah ✓' : 'belum'}',
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w700,
-                    color: _sudah.contains(k.id)
-                        ? AppColors.greenDark
-                        : Colors.white,
-                  ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      '${k.nama} · ${_sudah.contains(k.id) ? 'sudah' : 'belum'}',
+                      style: TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w700,
+                        color: _sudah.contains(k.id)
+                            ? AppColors.greenDark
+                            : Colors.white,
+                      ),
+                    ),
+                    if (_sudah.contains(k.id)) ...[
+                      const SizedBox(width: 4),
+                      const Icon(
+                        Icons.check_circle,
+                        size: 15,
+                        color: AppColors.green,
+                      ),
+                    ],
+                  ],
                 ),
               ),
           ],

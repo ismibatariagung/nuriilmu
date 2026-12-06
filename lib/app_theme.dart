@@ -112,6 +112,9 @@ class ArabicText extends StatelessWidget {
         fontFamily: 'Amiri',
         fontSize: fontSize,
         height: 2.0,
+        // Harakat & tanda waqaf Amiri tinggi: bagi ruang baris sama rata
+        // di atas dan bawah agar tidak menimpa teks di atasnya.
+        leadingDistribution: TextLeadingDistribution.even,
         color: AppColors.text,
       ),
     );
